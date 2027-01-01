@@ -1,0 +1,15 @@
+# Known limitations
+
+- Use a current browser with IndexedDB. WebGL 2 is needed for 3D. With graphics disabled, use the cover grid or list and the 2D knowledge explorer. Graphics quality varies with hardware. The 3D shelf paginates books and the graph switches to its searchable list above 500 visible nodes. A list shows up to 1,000 matches at once.
+- The offline app shell needs a successful first load on localhost or HTTPS. Service-worker installation and browser storage remain subject to device policies and eviction. Direct file access was blocked by the managed test browser.
+- The app stores a single local profile. It has no sync or authentication. Use one editing tab at a time. Multiple browser tabs can have stale data. Export regular backups.
+- Open Library search and cover availability depend on internet access, CORS, provider limits and the specific edition. Work-level results may mix editions. Check page counts and publisher before saving. Upload an image manually if a cover is missing or restricted.
+- The importer accepts UTF-8 CSV/TSV up to 10 MiB, 50,000 records and 100 headings per file. Split larger datasets. XML, spreadsheet files and natural-language documents are outside the CSV importer. When a malformed quoted field spans records, correct the source and recheck the row count. A semicolon within an entity name cannot be used literally in the simple connections field. Use the advanced ID format.
+- Image input is limited to 12 MiB and 48 megapixels. Restore accepts version 2 JSON backups up to 160 MiB. Browser memory and storage quotas may impose lower limits. Images increase backup size. Avoid growing a single backup beyond this limit. Data exports are not encrypted.
+- Spoiler protection depends on explicit levels and the reader’s decisions. The raw import preview, notes, book metadata, error reports and full backups may contain plot details. There is no automated analysis of literary content.
+- Goal periods are explicit dates. Create or adjust a goal for the next period. Reading totals do not give extra page credit for rereading a previously recorded range. Sessions spanning midnight count on the recorded session date. Timers use the device clock. Reminders run while the app is open and may be delayed by browser suspension.
+- The environmental soundscapes are synthesised effects. Narration depends on the browser and installed voices. The test environment reported zero speech voices, so audible speech remains unverified. Online voices may process text remotely.
+- Exported PNGs use a flat layout. Large exports can have overlapping labels. Use JSON, GraphML or CSV for detailed analysis. This edition does not offer SVG export.
+- Automated verification used desktop Chromium with software WebGL and emulated narrow viewports. Physical mobile devices, OS-level installation, screen-reader listening and browser-specific voice behaviour still require device checks. See [the testing checklist](TESTING.md).
+
+© Copyright 2027 Subin Khullar. All rights reserved.

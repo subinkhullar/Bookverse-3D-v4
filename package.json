@@ -1,0 +1,31 @@
+{
+  "name": "bookverse-3d",
+  "version": "4.0.0",
+  "description": "BOOKVERSE 3D by Subin Khullar. Your Books. Your Characters. Your Universe.",
+  "main": "app.js",
+  "scripts": {
+    "test": "node --test --test-isolation=none tests/*.test.mjs",
+    "build": "node build.mjs",
+    "start": "python3 -m http.server 3000 --bind 127.0.0.1",
+    "browser": "node tests/browser.cjs",
+    "release": "npm run build && python3 package_release.py"
+  },
+  "keywords": [],
+  "author": "Subin Khullar",
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "6.0.2",
+    "@fontsource-variable/source-serif-4": "6.0.3",
+    "axe-core": "4.14.1",
+    "d3-force-3d": "3.0.9",
+    "esbuild": "0.28.2",
+    "lucide": "1.98.0",
+    "papaparse": "5.7.2",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1",
+    "prettier": "3.10.3"
+  }
+}
