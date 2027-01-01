@@ -1,0 +1,6 @@
+type,name,description,connections
+Character,Arin,Main protagonist,Lyra;Varos
+Character,Lyra,Scholar and ally,Arin
+Character,Varos,Political rival,Arin
+Location,North Kingdom,Main fictional kingdom,Arin
+Concept,Ancient Code,Mysterious knowledge,Lyra
